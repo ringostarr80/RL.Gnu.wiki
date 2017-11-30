@@ -1,5 +1,5 @@
 [getloadavg [GetLoadAverages]](getloadavg)  
-getpid [GetPid]  
-getppid [GetPPid]  
+[getpid [GetPid]](getpid)  
+[getppid [GetPPid]](getppid)  
 get_nprocs [GetNumberOfProcesses]  
 get_nprocs_conf [GetNumberOfProcessesConfigured]
