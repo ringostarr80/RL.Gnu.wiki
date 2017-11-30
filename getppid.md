@@ -7,7 +7,7 @@ namespace RL.Gnu
     class libc
     {
         int getppid();
-        int GetPpid();
+        int GetPPid();
     }
 }
 ```
