@@ -1,4 +1,4 @@
-getloadavg [GetLoadAverages]  
+[getloadavg [GetLoadAverages]](getloadavg)  
 getpid [GetPid]  
 getppid [GetPPid]  
 get_nprocs [GetNumberOfProcesses]  
